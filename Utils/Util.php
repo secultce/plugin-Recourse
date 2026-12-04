@@ -97,6 +97,7 @@ class Util
                         'email' => $recourse->agent->user->email,
                         'opportunityName' => $recourse->opportunity->name,
                         'agentId' => $recourse->agent->id,
+                        'recourseId' => $recourse->id,
                     ];
                     $msg = new AMQPMessage(json_encode($data), ['delivery_mode' => AMQPMessage::DELIVERY_MODE_PERSISTENT]);
 
